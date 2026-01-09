@@ -1,0 +1,40 @@
+:root{
+  --green:#1d8c4f;
+  --mint:#e6ffed;
+  --card:#ffffff;
+  --accent:#66bb6a;
+}
+*{box-sizing:border-box}
+body{
+  font-family: "Poppins", sans-serif;
+  margin:0;
+  background: linear-gradient(135deg,#eafaf0,#f6fff8);
+  color:#0e3b2e;
+}
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 28px;
+  background:var(--green);
+  color:white;
+}
+.navbar .logo{font-weight:700}
+.navlinks{list-style:none;display:flex;gap:18px;margin:0;padding:0}
+.navlinks a{color:white;text-decoration:none;font-weight:600}
+.container{max-width:1100px;margin:30px auto;padding:0 20px;display:grid;grid-template-columns:360px 1fr;gap:24px}
+.form-card{background:var(--card);padding:20px;border-radius:14px;box-shadow:0 8px 24px rgba(29,140,79,0.12)}
+.form-card h2{margin-top:0;color:var(--green)}
+.form-card input{width:100%;padding:10px;border-radius:10px;border:1px solid #cfead6;margin:10px 0}
+.form-actions{display:flex;gap:10px}
+button{background:var(--green);color:white;padding:10px 14px;border-radius:10px;border:none;cursor:pointer;font-weight:600}
+button:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(29,140,79,0.15)}
+.ai-status{margin-top:12px;padding:10px;border-radius:10px;background:#f0fff2;border-left:4px solid var(--accent);color:#165a2d}
+.results{padding:10px}
+.meal-card{background:white;border-radius:12px;padding:14px;margin-bottom:14px;box-shadow:0 6px 20px rgba(0,0,0,0.05);display:grid;grid-template-columns:1fr 120px;gap:12px;align-items:center}
+.meal-card h3{margin:0;color:var(--green)}
+.meal-card .ingredients{font-size:13px;color:#334d3b}
+.meal-card .cal{font-weight:700;color:#0f4d2f}
+.tips, .summary{background:var(--mint);padding:12px;border-radius:10px;margin-bottom:12px;border-left:4px solid var(--accent)}
+.saved-list{display:flex;flex-direction:column;gap:10px}
+@media(max-width:880px){.container{grid-template-columns:1fr}}

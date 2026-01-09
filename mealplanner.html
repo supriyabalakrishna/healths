@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Meal Planner | HealthSync</title>
+  <link rel="stylesheet" href="mealplanner-style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Health<span>Sync</span></div>
+    <ul class="navlinks">
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="mealplanner.html" class="active">Meal Planner</a></li>
+      <li><a href="reminders.html">Reminders</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section class="form-card">
+      <h2>🍽️ AI Meal Planner</h2>
+      <form id="mealForm">
+        <input id="goal" placeholder="Goal (e.g., weight loss, manage diabetes)" />
+        <input id="diet" placeholder="Diet (e.g., vegetarian, vegan, non-veg)" />
+        <input id="calories" type="number" placeholder="Target calories (e.g., 1800)" />
+        <input id="allergies" placeholder="Allergies (comma separated) - optional" />
+        <div class="form-actions">
+          <button id="generateBtn" type="submit">Generate Plan</button>
+          <button id="viewSaved" type="button">View Saved Plans</button>
+        </div>
+      </form>
+      <div id="aiStatus" class="ai-status">AI suggestions will appear here.</div>
+    </section>
+
+    <section class="results" id="results"></section>
+  </main>
+
+  <script src="mealplanner.js"></script>
+</body>
+</html>

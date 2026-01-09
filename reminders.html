@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>💊 HealthSync | Medication Reminders</title>
+  <link rel="stylesheet" href="reminders.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <h1>💊 HealthSync Reminders</h1>
+    <a href="dashboard.html" class="back-btn">← Dashboard</a>
+  </nav>
+
+  <section class="reminder-container">
+    <div class="reminder-form">
+      <h2>Add New Medication</h2>
+      <input type="text" id="pillName" placeholder="Pill name (e.g., Metformin)" required />
+      <input type="time" id="pillTime" required />
+      <button id="addReminderBtn">Add Reminder</button>
+    </div>
+
+    <div class="reminder-list">
+      <h2>Upcoming Pills</h2>
+      <ul id="reminderList"></ul>
+    </div>
+  </section>
+
+  <script src="reminders.js"></script>
+</body>
+</html>

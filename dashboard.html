@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HealthSync Dashboard</title>
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body>
+  <!-- Top Navbar -->
+  <nav class="navbar">
+    <h1>🩺 HealthSync</h1>
+    <button id="logoutBtn">Logout</button>
+  </nav>
+
+  <main class="dashboard">
+    <!-- Welcome Section -->
+    <section class="welcome-section fade-in">
+      <h2 id="welcomeUser">Welcome, User!</h2>
+      <p>Here’s your health snapshot for today 🩺</p>
+    </section>
+
+    <!-- Cards Section -->
+    <section class="cards">
+      <div class="card fade-in delay-1">
+        <h3>Vitals</h3>
+        <div class="vital">
+          <p>Blood Pressure: <span id="bp">120/80</span> mmHg</p>
+          <p>Blood Sugar: <span id="sugar">95</span> mg/dL</p>
+          <p>Heart Rate: <span id="hr">76</span> bpm</p>
+        </div>
+      </div>
+
+      <div class="card fade-in delay-2">
+        <h3>Medications</h3>
+        <ul id="medList">
+          <li>Metformin – Morning</li>
+          <li>Atenolol – Night</li>
+        </ul>
+      </div>
+
+      <div class="card fade-in delay-3">
+        <h3>Appointments</h3>
+        <ul id="apptList">
+          <li>Dr. Sharma – 25 Oct 2025</li>
+          <li>Eye Checkup – 31 Oct 2025</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Secondary Navbar (for features like vitals, reminders, planner) -->
+    <nav class="navbar secondary-navbar">
+      <h3 style="color: darkgreen;">Vitals,Reminders,Meal Planner</h3>
+      <div class="logo">Health<span>Sync</span></div>
+      <ul>
+        <li><a href="vitals.html" class="active">Vitals</a></li>
+        <li><a href="reminders.html">Reminders</a></li>
+        <li><a href="#">Meal Planner</a></li>
+      </ul>
+    </nav>
+
+    <!-- Alerts Section -->
+    <section class="alerts fade-in delay-4">
+      <h3>⚠️ Alerts</h3>
+      <div id="alertBox" class="alert-box">
+        <p>No abnormal vitals detected ✅</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/dashboard.js"></script>
+
+  <script>
+    // Smooth page load animation
+    window.addEventListener("load", () => {
+      document.body.classList.add("loaded");
+    });
+
+    // Fade-out before leaving page
+    document.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", e => {
+        const href = link.getAttribute("href");
+        if (!href || href.startsWith("#")) return;
+
+        e.preventDefault();
+        document.body.classList.remove("loaded");
+        setTimeout(() => {
+          window.location.href = href;
+        }, 400);
+      });
+    });
+  </script>
+</body>
+</html>
